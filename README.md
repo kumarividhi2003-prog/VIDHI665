@@ -9,7 +9,7 @@
 ## 🧠 About Me
 - 🌱 Currently learning **Full Stack Development** and **IoT Systems**
 - 💻 Strong foundation in **C, C++, Python, SQL**
-- 🤝 Open to collaborations on **IoT**, **Data Science**, and **Full Stack Projects**
+- 🤝 Open to collaborations on **IoT** and **Full Stack Projects**
 - ⚡ Dedicated to continuous learning and improving problem-solving skills
 
 ---
